@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="apBackground" prefHeight="1080.0" prefWidth="1920.0" style="-fx-background-color: #FCCD8C;" stylesheets="@../../../Style.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.checkers.CheckersController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#603636" height="902.0" layoutX="509.0" layoutY="89.0" stroke="BLACK" strokeType="INSIDE" width="902.0">
+         <effect>
+            <DropShadow />
+         </effect>
+      </Rectangle>
+   
+                      <GridPane fx:id="boardGrid" alignment="CENTER" gridLinesVisible="true" hgap="0" layoutX="550.0" layoutY="127.0" maxHeight="821.0" maxWidth="821.0" minHeight="821.0" minWidth="821.0" prefHeight="821.0" prefWidth="821.0" style="-fx-background-color: BLACK;" vgap="0">
+         <effect>
+            <InnerShadow radius="4.75" width="0.0" />
+         </effect>
+         <columnConstraints>
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+      </GridPane>
+   
+                      <Button fx:id="btnRestart" layoutX="160.0" layoutY="171.0" onAction="#restartGame" prefHeight="46.0" prefWidth="233.0" style="-fx-background-radius: 20;" text="Restart Game" textFill="WHITE">
+         <font>
+            <Font name="Serif Bold" size="24.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnUndo" layoutX="230.0" layoutY="79.0" onAction="#undoMove" prefHeight="82.0" prefWidth="71.0" style="-fx-background-radius: 20;">
+         <graphic>
+            <ImageView fitHeight="54.0" fitWidth="54.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Pict/icon-undo.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="btnRedo" layoutX="316.0" layoutY="79.0" onAction="#redoMove" prefHeight="82.0" prefWidth="71.0" style="-fx-background-radius: 20;">
+         <graphic>
+            <ImageView fitHeight="54.0" fitWidth="51.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Pict/icon-redo.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Label layoutX="601.0" layoutY="95.0" text="A" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="703.0" layoutY="95.0" text="B" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="802.0" layoutY="95.0" text="C" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="903.0" layoutY="95.0" text="D" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1007.0" layoutY="95.0" text="E" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1107.0" layoutY="95.0" text="F" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1205.0" layoutY="95.0" text="G" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1302.0" layoutY="95.0" text="H" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="173.0" text="8" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="271.0" text="7" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="373.0" text="6" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="472.0" text="5" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="576.0" text="4" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="671.0" text="3" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="776.0" text="2" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="524.0" layoutY="882.0" text="1" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="602.0" layoutY="954.0" text="A" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="704.0" layoutY="954.0" text="B" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="803.0" layoutY="954.0" text="C" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="904.0" layoutY="954.0" text="D" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1008.0" layoutY="954.0" text="E" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1108.0" layoutY="954.0" text="F" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1206.0" layoutY="954.0" text="G" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1303.0" layoutY="954.0" text="H" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="171.0" text="8" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="269.0" text="7" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="371.0" text="6" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="470.0" text="5" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="574.0" text="4" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="669.0" text="3" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="774.0" text="2" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="1385.0" layoutY="880.0" text="1" textFill="#bfbbbb">
+         <font>
+            <Font name="SansSerif Bold" size="20.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="174.0" layoutY="900.0" prefHeight="89.0" prefWidth="267.0" style="-fx-background-color: BLACK; -fx-background-radius: 20;">
+         <children>
+            <Label layoutX="99.0" layoutY="27.0" text="Player 1" textFill="WHITE">
+               <font>
+                  <Font name="SansSerif Bold" size="30.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="62.0" fitWidth="63.0" layoutX="19.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Pict/logo_player1.png" />
+               </image>
+            </ImageView>
+         </children>
+         <effect>
+            <DropShadow />
+         </effect>
+      </AnchorPane>
+      <AnchorPane layoutX="1472.0" layoutY="90.0" prefHeight="89.0" prefWidth="267.0" style="-fx-background-color: #a80000; -fx-background-radius: 20;">
+         <children>
+            <Label layoutX="99.0" layoutY="27.0" text="Player 2" textFill="WHITE">
+               <font>
+                  <Font name="SansSerif Bold" size="30.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="62.0" fitWidth="63.0" layoutX="19.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Pict/logo_player1.png" />
+               </image>
+            </ImageView>
+         </children>
+         <effect>
+            <DropShadow />
+         </effect>
+      </AnchorPane>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#603636" height="1082.0" layoutX="-3.0" layoutY="-2.0" stroke="BLACK" strokeType="INSIDE" width="120.0">
+         <effect>
+            <DropShadow />
+         </effect>
+      </Rectangle>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#603636" height="1680.0" layoutX="929.0" layoutY="-810.0" rotate="90.0" stroke="BLACK" strokeType="INSIDE" width="60.0">
+         <effect>
+            <DropShadow />
+         </effect>
+      </Rectangle>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#603636" height="1082.0" layoutX="1800.0" layoutY="-1.0" stroke="BLACK" strokeType="INSIDE" width="120.0">
+         <effect>
+            <DropShadow />
+         </effect>
+      </Rectangle>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#603636" height="1680.0" layoutX="929.0" layoutY="211.0" rotate="90.0" stroke="BLACK" strokeType="INSIDE" width="60.0">
+         <effect>
+            <DropShadow />
+         </effect>
+      </Rectangle>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="4.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="63.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="1809.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="1868.0" layoutY="4.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="3.0" layoutY="1026.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="62.0" layoutY="1026.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="1809.0" layoutY="1026.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="46.0" fitWidth="50.0" layoutX="1868.0" layoutY="1026.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="btnHome" layoutX="139.0" layoutY="76.0" onAction="#BackToMainMenu" prefHeight="82.0" prefWidth="71.0" style="-fx-background-radius: 20;">
+         <graphic>
+            <ImageView fitHeight="66.0" fitWidth="68.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../Pict/icon-home.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <ImageView fx:id="imvPlayer1Turn" fitHeight="64.0" fitWidth="150.0" layoutX="276.0" layoutY="808.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/Player1_Turn-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="imvPlayer2Turn" fitHeight="64.0" fitWidth="150.0" layoutX="1574.0" layoutY="219.0" pickOnBounds="true" preserveRatio="true" rotate="180.0">
+         <image>
+            <Image url="@../../../Pict/Player2_Turn-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="364.0" layoutY="183.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="163.0" layoutY="183.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../Pict/icon-mur.png" />
+         </image>
+      </ImageView>
+      <GridPane fx:id="gridBlackCaptured" layoutX="1456.0" layoutY="315.0" prefHeight="518.0" prefWidth="301.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+      </GridPane>
+      <GridPane fx:id="gridRedCaptured" layoutX="157.0" layoutY="281.0" prefHeight="518.0" prefWidth="301.0">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+            <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+      </GridPane>
+      <AnchorPane fx:id="apWinTheGane" layoutX="10.0" layoutY="10.0" prefHeight="1080.0" prefWidth="1920.0" style="-fx-background-color: rgba(0,0,0,0.5);" visible="false">
+         <children>
+            <AnchorPane layoutX="228.0" layoutY="51.0" prefHeight="850.0" prefWidth="1376.0">
+               <children>
+                  <ImageView fitHeight="753.0" fitWidth="431.0" layoutX="516.0" layoutY="249.0" pickOnBounds="true" preserveRatio="true" style="-fx-rotate: 90;">
+                     <image>
+                        <Image url="@../../../Pict/background.png" />
+                     </image>
+                     <effect>
+                        <DropShadow height="114.79" radius="64.955" width="147.03" />
+                     </effect>
+                  </ImageView>
+                  <ImageView fitHeight="629.0" fitWidth="854.0" layoutX="305.0" layoutY="28.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../Pict/winner_banner.png" />
+                     </image>
+                  </ImageView>
+                  <Label fx:id="lblPlayerWin" alignment="CENTER" layoutX="563.0" layoutY="499.0" prefHeight="45.0" prefWidth="338.0" text="Player 1 / Player 2" textAlignment="CENTER">
+                     <font>
+                        <Font name="Serif Bold" size="40.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="btnRestart1" layoutX="586.0" layoutY="576.0" onAction="#restartGame" prefHeight="46.0" prefWidth="294.0" style="-fx-background-radius: 20;" text="Restart Game" textFill="WHITE">
+                     <font>
+                        <Font name="Serif Bold" size="24.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="btnBackToMainMenu" layoutX="586.0" layoutY="654.0" onAction="#BackToMainMenu" prefHeight="46.0" prefWidth="294.0" style="-fx-background-radius: 20;" text="Back To Main Menu" textFill="WHITE">
+                     <font>
+                        <Font name="Serif Bold" size="24.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

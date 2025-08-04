@@ -1,0 +1,39 @@
+.button {
+    -fx-background-color: #a80000;
+}
+
+.button:hover {
+    -fx-background-color: #d10000;
+}
+
+#btnRestart:hover {
+    -fx-background-color: #a80000;
+}
+
+#btnRestart {
+    -fx-background-color: #603636;
+}
+
+#btnHome {
+    -fx-background-color:  rgba(0,0,0,0);
+}
+
+#btnHome:hover{
+    -fx-background-color: #a80000;
+}
+
+#btnUndo {
+    -fx-background-color:  rgba(0,0,0,0);
+}
+
+#btnUndo:hover{
+    -fx-background-color: #a80000;
+}
+
+#btnRedo {
+    -fx-background-color:  rgba(0,0,0,0);
+}
+
+#btnRedo:hover{
+    -fx-background-color: #a80000;
+}
